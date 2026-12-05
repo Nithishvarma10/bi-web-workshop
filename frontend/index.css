@@ -6,6 +6,7 @@
     overflow: hidden;
     margin-left: auto;
     margin-right: auto;
+    background-color: bisque;
 
 }
 #card img{
@@ -25,7 +26,20 @@
     padding: 4px;
     margin-bottom: 6px;
 }
+#nav{
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: bisque;
+    padding: 10px;
+}
+#nav a{
+    text-decoration: none;
+    padding: 10px;
+    color: black;
 
+}
 
 
 
